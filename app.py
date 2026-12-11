@@ -3,10 +3,10 @@ import pandas as pd
 import pickle
 
 #page confiuration
-st.set_page_config(page_title='Loan Classification', page_icon='logo.jpg', layout = 'wide')
+st.set_page_config(page_title='Loan Classification', page_icon='logo.jpeg', layout = 'wide')
 with st.sidebar:
     st.title("Loan Classification")
-    st.image("logo.jpg")
+    st.image("logo.jpeg")
 
 #load the model
 with open("best_model_pipeline.pkl", 'rb') as file:
